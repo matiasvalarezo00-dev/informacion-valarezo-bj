@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biografía | Matías Valarezo</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    background: #edf0ec;
+    color: #303830;
+    line-height: 1.5;
+}
+
+.contenedor {
+    max-width: 65rem;
+    margin: auto;
+    background: white;
+    border: 1px solid #d8ded7;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+header {
+    background: #294637;
+    color: white;
+    text-align: center;
+    padding: 1.25rem;
+}
+
+/* LOGOTIPO */
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.75rem;
+}
+
+header p {
+    margin: 0.25rem 0 0;
+    color: #dce5dc;
+    font-size: 0.85rem;
+}
+
+.layout {
+    display: flex;
+    align-items: stretch;
+}
+
+.menu {
+    flex: 0 0 11rem;
+    background: #f3f5f1;
+    padding: 1rem 0.65rem;
+    border-right: 1px solid #dce1da;
+}
+
+.menu h2 {
+    margin: 0 0 0.75rem;
+    padding: 0 0.5rem;
+    color: #294637;
+    font-size: 1rem;
+}
+
+.menu a {
+    display: block;
+    color: #294637;
+    text-decoration: none;
+    padding: 0.65rem 0.5rem;
+    margin-bottom: 0.3rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.contenido {
+    flex: 1;
+    min-width: 0;
+    padding: 1.25rem;
+}
+
+.seccion {
+    margin-bottom: 1.4rem;
+    scroll-margin-top: 1rem;
+}
+
+h3 {
+    margin: 0 0 0.6rem;
+    color: #294637;
+    font-size: 1.15rem;
+}
+
+p {
+    margin-top: 0;
+}
+
+/* Video a la izquierda de la biografía */
+
+.presentacion {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+}
+
+.video-columna {
+    flex: 0 0 45mm;
+    text-align: center;
+}
+
+.video-contenedor {
+    width: 45mm;
+    height: 55mm;
+    margin: 0 auto 0.4rem;
+    background: white;
+    overflow: hidden;
+}
+
+video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: white;
+    border: none;
+}
+
+.video-columna p {
+    margin: 0;
+    color: #294637;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+.texto-presentacion {
+    flex: 1;
+    min-width: 0;
+}
+
+.datos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+}
+
+.dato {
+    padding: 0.7rem;
+    background: #f3f5f1;
+    border: 1px solid #e1e5df;
+    border-radius: 0.35rem;
+    font-size: 0.8rem;
+}
+
+.dato strong {
+    display: block;
+    color: #294637;
+    margin-bottom: 0.15rem;
+}
+
+.familia,
+.gustos,
+.sueno {
+    padding: 0.9rem;
+    background: #f3f5f1;
+    border: 1px solid #e1e5df;
+    border-radius: 0.4rem;
+    font-size: 0.85rem;
+}
+
+.familia p {
+    margin-bottom: 0.4rem;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.imagen {
+    overflow: hidden;
+    background: #f3f5f1;
+    border: 1px solid #dce1da;
+    border-radius: 0.4rem;
+}
+
+.imagen img {
+    display: block;
+    width: 100%;
+    height: 11rem;
+    object-fit: cover;
+}
+
+.imagen p {
+    margin: 0;
+    padding: 0.5rem;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #294637;
+}
+
+footer {
+    padding: 0.8rem;
+    background: #294637;
+    color: white;
+    text-align: center;
+    font-size: 0.75rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 0.4rem;
+    }
+
+    .menu {
+        flex-basis: 7rem;
+        padding: 0.6rem 0.35rem;
+    }
+
+    .menu a {
+        padding: 0.5rem 0.25rem;
+        font-size: 0.7rem;
+    }
+
+    .contenido {
+        padding: 0.7rem;
+    }
+
+    .presentacion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .video-columna {
+        flex-basis: auto;
+    }
+
+    .datos,
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 1.4rem;
+    }
+
+    .logo {
+        width: 75px;
+        height: 75px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <header>
+
+        <!-- LOGOTIPO PNG Y NOMBRE -->
+
+        <div class="encabezado">
+            <img src="LOGOTIPO.png" alt="Logotipo personal" class="logo">
+
+            <div>
+                <h1>Matías Valarezo</h1>
+                <p>Mi biografía personal</p>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="layout">
+
+        <nav class="menu">
+            <h2>Biografía</h2>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#datos">Datos personales</a>
+            <a href="#familia">Mi familia</a>
+            <a href="#gustos">Mis gustos</a>
+            <a href="#imagenes">Mis imágenes</a>
+            <a href="#sueno">Mi sueño</a>
+        </nav>
+
+        <main class="contenido">
+
+            <section class="seccion presentacion" id="sobre-mi">
+
+                <div class="video-columna">
+                    <div class="video-contenedor">
+                        <video controls preload="metadata" playsinline>
+                            <source src="Untitled video.mp4" type="video/mp4">
+                            Tu navegador no puede reproducir este video.
+                        </video>
+                    </div>
+                    <p>Mi video personal</p>
+                </div>
+
+                <div class="texto-presentacion">
+                    <h3>Sobre mí</h3>
+                    <p>
+                        Mi nombre es Matías Valarezo. Nací el 29 de
+                        septiembre de 2009 y soy ecuatoriano. Me considero
+                        una persona dedicada, atlética y comprometida
+                        con mis objetivos. Me gusta aprender, mejorar
+                        cada día y trabajar para cumplir mis sueños.
+                    </p>
+                </div>
+
+            </section>
+
+            <section class="seccion" id="datos">
+                <h3>Datos personales</h3>
+
+                <div class="datos">
+                    <div class="dato">
+                        <strong>Nombre completo</strong>
+                        Matías Valarezo
+                    </div>
+
+                    <div class="dato">
+                        <strong>Fecha de nacimiento</strong>
+                        29 de septiembre de 2009
+                    </div>
+
+                    <div class="dato">
+                        <strong>Nacionalidad</strong>
+                        Ecuatoriana
+                    </div>
+
+                    <div class="dato">
+                        <strong>Estatura</strong>
+                        1,70 metros
+                    </div>
+
+                    <div class="dato">
+                        <strong>Características</strong>
+                        Dedicado y atlético
+                    </div>
+
+                    <div class="dato">
+                        <strong>Objetivo personal</strong>
+                        Cumplir mis metas
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion" id="familia">
+                <h3>Mi familia</h3>
+
+                <div class="familia">
+                    <p><strong>Madre:</strong> Maribe Moreira</p>
+                    <p><strong>Padre:</strong> Gilbert Valarezo</p>
+                    <p><strong>Hermanas:</strong> Liz Valarezo y Jovana Valarezo</p>
+
+                    <p>
+                        Mi familia es una parte importante de mi vida.
+                        Su apoyo me motiva a seguir adelante y luchar
+                        por un futuro mejor.
+                    </p>
+                </div>
+            </section>
+
+            <section class="seccion" id="gustos">
+                <h3>Mis gustos</h3>
+
+                <div class="gustos">
+                    Me gustan las series de misterio y las historias
+                    de acción. Una de mis series favoritas es SEAL Team,
+                    porque representa el trabajo en equipo, la disciplina
+                    y el compromiso.
+                </div>
+            </section>
+
+            <section class="seccion" id="imagenes">
+                <h3>Mis imágenes favoritas</h3>
+
+                <div class="galeria">
+                    <div class="imagen">
+                        <img src="serie.png" alt="Serie favorita">
+                        <p>Series favoritas</p>
+                    </div>
+
+                    <div class="imagen">
+                        <img src="sueño.png" alt="Mi sueño profesional">
+                        <p>Mi sueño profesional</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion" id="sueno">
+                <h3>Mi sueño profesional</h3>
+
+                <div class="sueno">
+                    Mi sueño es formar parte de las Fuerzas Armadas
+                    y convertirme en militar. Quiero prepararme con
+                    disciplina, responsabilidad y esfuerzo para alcanzar
+                    esta meta, servir a mi país y hacer sentir orgullosa
+                    a mi familia.
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        Biografía personal de Matías Valarezo
+    </footer>
+
+</div>
+
+</body>
+</html>
